@@ -1,0 +1,6 @@
+{
+  "name": "Optika Pro — Foto va Video Texnika Do'koni",
+  "description": "Fotoapparatlar, obyektivlar, DJI stabilizatorlar va professional AI Bosh Konsultant platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
